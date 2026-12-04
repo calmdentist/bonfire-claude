@@ -1,0 +1,10 @@
+{
+  "name": "bonfire",
+  "displayName": "Bonfire",
+  "version": "0.1.0",
+  "description": "Find people in your circle when a current question, project, or experiment gives you a reason to talk.",
+  "author": {
+    "name": "Zoro Inc.",
+    "url": "https://onbonfire.xyz"
+  }
+}

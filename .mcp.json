@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bonfire": {
+      "type": "http",
+      "url": "https://app.onbonfire.xyz/mcp"
+    }
+  }
+}
