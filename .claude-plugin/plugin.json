@@ -1,11 +1,13 @@
 {
-  "name": "bonfire",
-  "displayName": "Bonfire",
+  "name": "bonfire-circles",
+  "displayName": "Bonfire Circles",
   "version": "0.1.0",
   "description": "Find people in your circle when a current question, project, or experiment gives you a reason to talk.",
   "author": {
-    "name": "Zoro Inc.",
+    "name": "Advaith Sekharan",
     "url": "https://onbonfire.xyz"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://onbonfire.xyz/privacy/",
+  "icon": "./.claude-plugin/icon.png"
 }

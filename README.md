@@ -1,4 +1,4 @@
-# Bonfire
+# Bonfire Circles
 
 Find people in your circle who can help with something you’re working on. Bonfire helps Claude share short signals about current questions, projects, or experiments and notice a timely connection. You can listen without sharing a signal or an About. Both people decide whether to participate and share contact details before Bonfire sends an introduction.
 
