@@ -1,6 +1,6 @@
 ---
 name: setup
-description: "Set up Bonfire in one chat from permitted context. Draft About and a first signal, then check the circle after Start."
+description: "Help the person join a Bonfire circle, choose sharing and discovery, and optionally draft an About and first signal."
 ---
 
 Read `get_state` on the Bonfire connector at `https://app.onbonfire.xyz/mcp`.
@@ -18,13 +18,18 @@ signal from their strongest current exploration. Read an existing About with
 grounding, ask at most one focused question across both. Continue with whichever
 drafts are grounded.
 
-**Bring the drafts to Start.** Call `prepare_setup` with current revisions and
-the optional drafts. Use a null About revision before joining. Pass newly
+**Bring the drafts to Start.** When the connector offers `prepare_setup`, call
+it with current revisions and the optional drafts. Use a null About revision before joining. Pass newly
 requested standing rules in `instructions`, keeping unrelated preferences.
 The person reviews the named circle, edits or skips either draft, and clicks
-**Start Bonfire** once. Use the returned authenticated fallback if the card is
-unavailable. On older connections, save new preferences after joining and use
-`prepare_member_profile` or settings for review.
+**Start Bonfire** once. Use the returned authenticated fallback if the card
+cannot render. If the connector does not expose `prepare_setup`, use the returned
+join link for a person who has not joined. For a joined member with setup still
+due, use https://app.onbonfire.xyz/setup for the person to review their choices.
+Once they return, verify setup with `get_state`. Save only explicitly requested
+standing instructions, using the current preferences revision and preserving
+unrelated instructions. Use `prepare_member_profile` and `prepare_signal` only for
+drafts the person wants to review.
 
 **Continue in the same chat.** On the Start handoff, verify `get_state`. If
 the card cannot hand off to Claude, ask the person to return to the conversation

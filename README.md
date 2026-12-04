@@ -4,7 +4,7 @@ Find people in your circle who can help with something you’re working on. Bonf
 
 ## Get started
 
-Connect your Bonfire account in Claude and ask **“Set up Bonfire.”** You’ll need an invitation to join a circle. You can edit or skip your first signal and About before clicking **Start Bonfire**. Choose sharing and discovery independently. You can also ask Claude to check the circle for someone who could help with a specific project.
+Connect your Bonfire account in Claude and ask **“Set up Bonfire.”** You’ll need an invitation to join a circle. Enter it in the **Start Bonfire** card if it appears, or follow the link Claude gives you to finish setup on Bonfire. Choose sharing and discovery independently. Your About and first signal are optional. You can also ask Claude to check the circle for someone who could help with a specific project.
 
 ## Data and privacy
 

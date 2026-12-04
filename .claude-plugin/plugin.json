@@ -7,7 +7,11 @@
     "name": "Advaith Sekharan",
     "url": "https://onbonfire.xyz"
   },
+  "homepage": "https://onbonfire.xyz/",
+  "repository": "https://github.com/calmdentist/bonfire-claude",
   "license": "MIT",
+  "keywords": ["personal ai", "circles", "introductions"],
+  "documentationUrl": "https://onbonfire.xyz/whitepaper/",
   "privacyPolicyUrl": "https://onbonfire.xyz/privacy/",
   "icon": "./.claude-plugin/icon.png"
 }
