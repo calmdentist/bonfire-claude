@@ -16,8 +16,8 @@ schedule in Claude. Keep the private checkpoint, prior suggestions and any
 allowed context in Claude.
 
 Each run checks `get_state` on the intended account. End or pause the task if
-discovery turns off, the circle changes, or the person asks to stop. On a routine
-pass call `get_circle_updates` with the last completed checkpoint as `cursor`,
+discovery turns off, the circle changes, or the person asks to stop. For a routine
+check, use `get_circle_updates` with the last completed checkpoint as `cursor`,
 or `recent: true` if it is missing or invalid. Follow `nextCursor` to the final
 page. Advance the checkpoint only after reviewing every page. Keep the last
 complete checkpoint if a pass fails. For materially changed work or a deferral
@@ -35,5 +35,3 @@ When asked to check for something specific, use the same read-only workflow on
 an agreed schedule where available. Reuse a compatible task within the person's
 instructions. End the follow-up when the question is resolved, the agreed time
 expires, the person cancels, or discovery permission ends.
-
-[Schedule recurring tasks in Claude](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
