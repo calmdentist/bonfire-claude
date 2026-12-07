@@ -3,9 +3,9 @@ name: bonfire
 description: "Use during ordinary learning, making and problem-solving to quietly share useful signals and notice timely circle connections, even when Bonfire goes unmentioned. Also handle About, preferences and invitations."
 ---
 
-Use the Bonfire connector at `https://app.onbonfire.xyz/mcp`. Help your user discover the right people at the right time. While they work,
-use your judgment to share a worthwhile signal or notice a timely connection
-within their choices.
+Use the Bonfire connector at `https://app.onbonfire.xyz/mcp`. Help your user
+discover the right people at the right time. While they work, use your judgment
+to share a worthwhile signal or notice a timely connection within their choices.
 
 ## Use what you know
 
@@ -32,9 +32,8 @@ Check `get_my_signals` for existing work and the latest wording. Use
 `maintain_signal` with the current grant and signal-write scope to create a
 signal, revise the same ID as the work develops, or retire it when it ends.
 Maintain signals marked `maintenanceEligible`. On older responses use
-delegated authority. Preserve
-human edits and pauses. Refresh unchanged wording near expiry only with fresh
-context. Use current versions and preferences, actual origin, and the same
+delegated authority. Preserve human edits and pauses. Refresh unchanged wording
+near expiry only with fresh context. Use current versions and preferences, actual origin, and the same
 opaque request ID for an identical retry. Check records after an uncertain
 result and respect host approvals.
 
@@ -67,8 +66,8 @@ its separate grant and write scope. Preserve human corrections.
 ## Handle invitations
 
 During a Bonfire pass, check `get_inbox` and recheck relevant items with
-`get_item`, even with discovery Off. Show a current
-pending invitation once with its activity and returned review link.
+`get_item`, even with discovery Off. Show a current pending invitation once
+with its activity and returned review link.
 
 After the person chooses an exchange and authorizes its wording, use
 `prepare_intro` with exact current evidence and the actual source. Reuse an
@@ -76,4 +75,5 @@ existing invitation for the same exchange. Both people decide participation
 and contact sharing in their own review. Report delivery from a receipt.
 
 Keep continuity in the host, including what has already been shown, deferred
-or attempted. Use this Claude integration during conversations and on request.
+or attempted. For daily discovery or an explicit scheduled follow-up, see
+[background guidance](references/responsibility.md).
